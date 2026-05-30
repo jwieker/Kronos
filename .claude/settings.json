@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//tmp/**)",
+      "Read(//private/tmp/**)",
+      "Bash(/opt/anaconda3/bin/python -u -)",
+      "Bash(echo \"EXIT=$?\")",
+      "Bash(/opt/anaconda3/bin/python examples/make_report.py)",
+      "Bash(open /Users/jeff/Kronos/Kronos/examples/GOOGL_report.html)"
+    ]
+  }
+}
